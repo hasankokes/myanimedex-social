@@ -1,0 +1,1331 @@
+{
+  "week": "2026-W49",
+  "generated_at": "2026-11-29T12:01:09+00:00",
+  "slots": {
+    "2026-11-30:post": {
+      "kind": "airing_week",
+      "slot": "post",
+      "date": "2026-11-30",
+      "data": {
+        "items": [
+          {
+            "id": 235,
+            "idMal": 235,
+            "title": {
+              "romaji": "Meitantei Conan",
+              "english": "Detective Conan"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": null,
+            "season": "WINTER",
+            "seasonYear": 1996,
+            "averageScore": 82,
+            "popularity": 81927,
+            "duration": 25,
+            "genres": [
+              "Adventure",
+              "Comedy",
+              "Mystery",
+              "Psychological"
+            ],
+            "siteUrl": "https://anilist.co/anime/235",
+            "nextAiringEpisode": {
+              "airingAt": 1796461200,
+              "episode": 1222
+            },
+            "airing": {
+              "airingAt": 1796461200,
+              "episode": 1222
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx235-MyYT7K3chBdO.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg",
+              "color": "#28a1e4"
+            },
+            "studio": "TMS Entertainment",
+            "airing_day": "Sat"
+          },
+          {
+            "id": 202250,
+            "idMal": 62922,
+            "title": {
+              "romaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
+              "english": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 12,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 62,
+            "popularity": 29589,
+            "duration": 23,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Fantasy"
+            ],
+            "siteUrl": "https://anilist.co/anime/202250",
+            "nextAiringEpisode": {
+              "airingAt": 1796488200,
+              "episode": 10
+            },
+            "airing": {
+              "airingAt": 1796488200,
+              "episode": 10
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202250-mpm2cvr92Au2.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
+              "color": "#bbe45d"
+            },
+            "studio": "SynergySP",
+            "airing_day": "Sat"
+          },
+          {
+            "id": 204389,
+            "idMal": 63140,
+            "title": {
+              "romaji": "Yasei no Last Boss ga Arawareta! 2nd Season",
+              "english": "A Wild Last Boss Appeared! Season 2"
+            },
+            "format": "ONA",
+            "status": "RELEASING",
+            "episodes": null,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 74,
+            "popularity": 26773,
+            "duration": 24,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Fantasy"
+            ],
+            "siteUrl": "https://anilist.co/anime/204389",
+            "nextAiringEpisode": {
+              "airingAt": 1796477400,
+              "episode": 11
+            },
+            "airing": {
+              "airingAt": 1796477400,
+              "episode": 11
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204389-jCoFCeTthDMy.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204389-jCoFCeTthDMy.jpg",
+              "color": "#e45dc9"
+            },
+            "studio": "WAO World",
+            "airing_day": "Sat"
+          },
+          {
+            "id": 205896,
+            "idMal": 63292,
+            "title": {
+              "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+              "english": "Full Clearing Another World under a Goddess with Zero Believers"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": null,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 65,
+            "popularity": 26530,
+            "duration": null,
+            "genres": [
+              "Adventure",
+              "Fantasy"
+            ],
+            "siteUrl": "https://anilist.co/anime/205896",
+            "nextAiringEpisode": {
+              "airingAt": 1795962600,
+              "episode": 8
+            },
+            "airing": {
+              "airingAt": 1796567400,
+              "episode": 9
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
+              "color": "#5dbbe4"
+            },
+            "studio": "HORNETS",
+            "airing_day": "Sun"
+          },
+          {
+            "id": 158871,
+            "idMal": 53876,
+            "title": {
+              "romaji": "Pocket Monsters (2023)",
+              "english": "Pokémon Horizons: The Series"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 162,
+            "season": "SPRING",
+            "seasonYear": 2023,
+            "averageScore": 73,
+            "popularity": 25203,
+            "duration": 24,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Fantasy"
+            ],
+            "siteUrl": "https://anilist.co/anime/158871",
+            "nextAiringEpisode": {
+              "airingAt": 1796378100,
+              "episode": 160
+            },
+            "airing": {
+              "airingAt": 1796378100,
+              "episode": 160
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx158871-GBM9AMDfDRSu.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx158871-GBM9AMDfDRSu.jpg",
+              "color": "#e4bb28"
+            },
+            "studio": "OLM",
+            "airing_day": "Fri"
+          }
+        ],
+        "date_range": "Nov 30 – Dec 6",
+        "season": "FALL",
+        "year": 2026
+      },
+      "anime_ids": [
+        235,
+        202250,
+        204389,
+        205896,
+        158871
+      ],
+      "caption": "What to watch this week (Nov 30 – Dec 6) — our Fall 2026 anime picks 🔥\n\n1. Detective Conan — Ep 1222 (Sat)\n2. Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest! — Ep 10 (Sat)\n3. A Wild Last Boss Appeared! Season 2 — Ep 11 (Sat)\n4. Full Clearing Another World under a Goddess with Zero Believers — Ep 9 (Sun)\n5. Pokémon Horizons: The Series — Ep 160 (Fri)\n\nSave this post for your watch night and tag a friend who's behind on Detective Conan.\nGet episode reminders in the MyAnimeDex app (link in bio).\n\n#anime #newanime #fall2026anime #detectiveconan #myanimedex"
+    },
+    "2026-11-30:reel": {
+      "kind": "reel_quick_quiz",
+      "slot": "reel",
+      "date": "2026-11-30",
+      "data": {
+        "rounds": [
+          {
+            "id": 5081,
+            "idMal": 5081,
+            "title": {
+              "romaji": "Bakemonogatari",
+              "english": "Bakemonogatari"
+            },
+            "format": "TV",
+            "status": "FINISHED",
+            "episodes": 15,
+            "season": "SUMMER",
+            "seasonYear": 2009,
+            "averageScore": 82,
+            "popularity": 349694,
+            "duration": 24,
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Mystery",
+              "Psychological",
+              "Romance",
+              "Supernatural"
+            ],
+            "siteUrl": "https://anilist.co/anime/5081",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx5081-9GocceQ5Z865.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx5081-9GocceQ5Z865.jpg",
+              "color": "#4393e4"
+            },
+            "studio": "Shaft",
+            "focus": [
+              0.36,
+              0.56
+            ]
+          }
+        ],
+        "seed": 49
+      },
+      "anime_ids": [
+        5081
+      ],
+      "caption": "Only real anime fans get this in 3 seconds 👀 Comment your guess!\n\n🔔 Follow for a new \"guess the anime\" every day.\n\n#anime #guesstheanime #animequiz #myanimedex"
+    },
+    "2026-11-30:story": {
+      "kind": "story_anime_of_day",
+      "slot": "story",
+      "date": "2026-11-30",
+      "data": {
+        "anime": {
+          "id": 195516,
+          "idMal": 61987,
+          "title": {
+            "romaji": "Kusuriya no Hitorigoto 3rd Season",
+            "english": "The Apothecary Diaries Season 3"
+          },
+          "format": "TV",
+          "status": "RELEASING",
+          "episodes": 12,
+          "season": "FALL",
+          "seasonYear": 2026,
+          "averageScore": 85,
+          "popularity": 118594,
+          "duration": 24,
+          "genres": [
+            "Drama",
+            "Mystery"
+          ],
+          "siteUrl": "https://anilist.co/anime/195516",
+          "nextAiringEpisode": {
+            "airingAt": 1796392800,
+            "episode": 10
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195516-MJpUZlOberqH.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
+            "color": "#e4a128"
+          },
+          "studio": "OLM"
+        },
+        "season": "FALL",
+        "year": 2026
+      },
+      "anime_ids": [
+        195516
+      ]
+    },
+    "2026-12-01:reel": {
+      "kind": "reel_quiz",
+      "slot": "reel",
+      "date": "2026-12-01",
+      "data": {
+        "rounds": [
+          {
+            "id": 101348,
+            "idMal": 37521,
+            "title": {
+              "romaji": "VINLAND SAGA",
+              "english": "Vinland Saga"
+            },
+            "format": "TV",
+            "status": "FINISHED",
+            "episodes": 24,
+            "season": "SUMMER",
+            "seasonYear": 2019,
+            "averageScore": 87,
+            "popularity": 563866,
+            "duration": 24,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Drama"
+            ],
+            "siteUrl": "https://anilist.co/anime/101348",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx101348-2fhDFPCuMNiz.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101348-2fhDFPCuMNiz.jpg",
+              "color": "#f16b5d"
+            },
+            "studio": "WIT STUDIO",
+            "level": "EASY",
+            "focus": [
+              0.52,
+              0.58
+            ]
+          },
+          {
+            "id": 20997,
+            "idMal": 28999,
+            "title": {
+              "romaji": "Charlotte",
+              "english": null
+            },
+            "format": "TV",
+            "status": "FINISHED",
+            "episodes": 13,
+            "season": "SUMMER",
+            "seasonYear": 2015,
+            "averageScore": 75,
+            "popularity": 444114,
+            "duration": 24,
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance",
+              "Sci-Fi",
+              "Supernatural"
+            ],
+            "siteUrl": "https://anilist.co/anime/20997",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20997-axVYrsIfjtYJ.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20997-axVYrsIfjtYJ.jpg",
+              "color": "#f1c9a1"
+            },
+            "studio": "P.A.WORKS",
+            "level": "MEDIUM",
+            "focus": [
+              0.4,
+              0.45
+            ]
+          },
+          {
+            "id": 133965,
+            "idMal": 48926,
+            "title": {
+              "romaji": "Komi-san wa, Komyushou desu.",
+              "english": "Komi Can’t Communicate"
+            },
+            "format": "TV",
+            "status": "FINISHED",
+            "episodes": 12,
+            "season": "FALL",
+            "seasonYear": 2021,
+            "averageScore": 76,
+            "popularity": 329611,
+            "duration": 24,
+            "genres": [
+              "Comedy",
+              "Romance",
+              "Slice of Life"
+            ],
+            "siteUrl": "https://anilist.co/anime/133965",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx133965-9TZBS4m4yvED.png",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx133965-9TZBS4m4yvED.png",
+              "color": null
+            },
+            "studio": "OLM",
+            "level": "HARD",
+            "focus": [
+              0.47,
+              0.52
+            ]
+          }
+        ],
+        "seed": 49
+      },
+      "anime_ids": [
+        101348,
+        20997,
+        133965
+      ],
+      "caption": "Only real otaku get all 3 👀 Guess the anime before the reveal!\n\nDrop your score in the comments (no cheating 😤)\nA new anime quiz every day — follow so you don't miss it.\n\n#anime #animequiz #guesstheanime #myanimedex"
+    },
+    "2026-12-01:story": {
+      "kind": "story_tip",
+      "slot": "story",
+      "date": "2026-12-01",
+      "data": {
+        "tip": {
+          "id": "roll-dice",
+          "title": "Can't decide?",
+          "text": "Tap Roll Dice on Home for a completely random anime.",
+          "screenshot": "assets/screenshots/app/dark/home.jpg"
+        }
+      },
+      "anime_ids": []
+    },
+    "2026-12-02:post": {
+      "kind": "feature",
+      "slot": "post",
+      "date": "2026-12-02",
+      "data": {
+        "feature": {
+          "id": "level-system",
+          "title": "Level up as you watch",
+          "description": "Earn XP for every anime you finish, review or add to a list. Climb from Rookie to Senpai, Sensei, Legend and Kami.",
+          "screenshot": "assets/screenshots/app/dark/profile.jpg"
+        }
+      },
+      "anime_ids": [],
+      "caption": "MyAnimeDex app tip: Level up as you watch 📲\n\nEarn XP for every anime you finish, review or add to a list. Climb from Rookie to Senpai, Sensei, Legend and Kami.\n\nFree on the App Store and Google Play — link in bio.\nSave this post so you don't forget it.\n\n👉 Swipe to see it in the app.\n\n#anime #animeapp #animetracker #myanimedex"
+    },
+    "2026-12-02:reel": {
+      "kind": "reel_quick_quiz",
+      "slot": "reel",
+      "date": "2026-12-02",
+      "data": {
+        "rounds": [
+          {
+            "id": 16498,
+            "idMal": 16498,
+            "title": {
+              "romaji": "Shingeki no Kyojin",
+              "english": "Attack on Titan"
+            },
+            "format": "TV",
+            "status": "FINISHED",
+            "episodes": 25,
+            "season": "SPRING",
+            "seasonYear": 2013,
+            "averageScore": 85,
+            "popularity": 1083973,
+            "duration": 24,
+            "genres": [
+              "Action",
+              "Drama",
+              "Fantasy",
+              "Mystery"
+            ],
+            "siteUrl": "https://anilist.co/anime/16498",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx16498-buvcRTBx4NSm.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx16498-buvcRTBx4NSm.jpg",
+              "color": "#f1a143"
+            },
+            "studio": "WIT STUDIO",
+            "focus": [
+              0.63,
+              0.38
+            ]
+          }
+        ],
+        "seed": 49
+      },
+      "anime_ids": [
+        16498
+      ],
+      "caption": "Only real anime fans get this in 3 seconds 👀 Comment your guess!\n\n🔔 Follow for a new \"guess the anime\" every day.\n\n#anime #guesstheanime #animequiz #myanimedex"
+    },
+    "2026-12-02:story": {
+      "kind": "story_your_pick",
+      "slot": "story",
+      "date": "2026-12-02",
+      "data": {
+        "a": {
+          "id": 209219,
+          "idMal": 63712,
+          "title": {
+            "romaji": "Tensei Goblin Dakedo Shitsumon Aru?",
+            "english": "So What's Wrong with Getting Reborn as a Goblin?"
+          },
+          "format": "ONA",
+          "status": "RELEASING",
+          "episodes": 12,
+          "season": "FALL",
+          "seasonYear": 2026,
+          "averageScore": 64,
+          "popularity": 25498,
+          "duration": 24,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy",
+            "Drama",
+            "Fantasy",
+            "Romance"
+          ],
+          "siteUrl": "https://anilist.co/anime/209219",
+          "nextAiringEpisode": {
+            "airingAt": 1796043600,
+            "episode": 9
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209219-3yhKlRx0LX3p.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg",
+            "color": "#a1c950"
+          },
+          "studio": "BAKKKA"
+        },
+        "b": {
+          "id": 206401,
+          "idMal": 63337,
+          "title": {
+            "romaji": "FX Senshi Kurumi-chan",
+            "english": "FX Fighter Kurumi-chan"
+          },
+          "format": "TV",
+          "status": "RELEASING",
+          "episodes": 12,
+          "season": "FALL",
+          "seasonYear": 2026,
+          "averageScore": 67,
+          "popularity": 20655,
+          "duration": 24,
+          "genres": [
+            "Drama",
+            "Slice of Life"
+          ],
+          "siteUrl": "https://anilist.co/anime/206401",
+          "nextAiringEpisode": {
+            "airingAt": 1796301000,
+            "episode": 10
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206401-8cAebkI0i8BA.png",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206401-8cAebkI0i8BA.png",
+            "color": "#f1d678"
+          },
+          "studio": "Passione"
+        },
+        "season": "FALL",
+        "year": 2026
+      },
+      "anime_ids": [
+        209219,
+        206401
+      ]
+    },
+    "2026-12-03:reel": {
+      "kind": "reel_weekend",
+      "slot": "reel",
+      "date": "2026-12-03",
+      "data": {
+        "items": [
+          {
+            "id": 204650,
+            "idMal": 63181,
+            "title": {
+              "romaji": "Tougen Anki: Nikko・Kegon no Taki-hen",
+              "english": "TOUGEN ANKI: Nikko Kegon Falls Arc"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 12,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 73,
+            "popularity": 23672,
+            "duration": 24,
+            "genres": [
+              "Action",
+              "Mystery",
+              "Supernatural"
+            ],
+            "siteUrl": "https://anilist.co/anime/204650",
+            "nextAiringEpisode": {
+              "airingAt": 1796394600,
+              "episode": 10
+            },
+            "airing": {
+              "airingAt": 1796394600,
+              "episode": 10
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204650-cAQOzQ84Lwk8.png",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204650-cAQOzQ84Lwk8.png",
+              "color": "#4393e4"
+            },
+            "studio": "Studio Hibari",
+            "airing_day": "Fri"
+          },
+          {
+            "id": 187402,
+            "idMal": 61153,
+            "title": {
+              "romaji": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
+              "english": "A Tale of the Secret Saint"
+            },
+            "format": "ONA",
+            "status": "RELEASING",
+            "episodes": null,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 69,
+            "popularity": 21717,
+            "duration": 24,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Fantasy"
+            ],
+            "siteUrl": "https://anilist.co/anime/187402",
+            "nextAiringEpisode": {
+              "airingAt": 1796475600,
+              "episode": 11
+            },
+            "airing": {
+              "airingAt": 1796475600,
+              "episode": 11
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187402-ReKkLwFmMV3q.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187402-ReKkLwFmMV3q.jpg",
+              "color": "#50bbe4"
+            },
+            "studio": "Felix Film",
+            "airing_day": "Sat"
+          },
+          {
+            "id": 200455,
+            "idMal": 62753,
+            "title": {
+              "romaji": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+              "english": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 12,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 67,
+            "popularity": 15542,
+            "duration": 24,
+            "genres": [
+              "Comedy",
+              "Fantasy",
+              "Romance"
+            ],
+            "siteUrl": "https://anilist.co/anime/200455",
+            "nextAiringEpisode": {
+              "airingAt": 1795962600,
+              "episode": 9
+            },
+            "airing": {
+              "airingAt": 1796567400,
+              "episode": 10
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200455-P3XStRQMJ7Di.png",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200455-P3XStRQMJ7Di.png",
+              "color": "#e45d35"
+            },
+            "studio": "Jumondou",
+            "airing_day": "Sun"
+          },
+          {
+            "id": 118123,
+            "idMal": 44042,
+            "title": {
+              "romaji": "Holo no Graffiti",
+              "english": null
+            },
+            "format": "ONA",
+            "status": "RELEASING",
+            "episodes": null,
+            "season": "SPRING",
+            "seasonYear": 2019,
+            "averageScore": 78,
+            "popularity": 14939,
+            "duration": 2,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Comedy"
+            ],
+            "siteUrl": "https://anilist.co/anime/118123",
+            "nextAiringEpisode": {
+              "airingAt": 1796547600,
+              "episode": 395
+            },
+            "airing": {
+              "airingAt": 1796547600,
+              "episode": 395
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx118123-xqn5fYsjKXJU.png",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png",
+              "color": "#e4ae5d"
+            },
+            "studio": "Cover Corp",
+            "airing_day": "Sun"
+          },
+          {
+            "id": 203490,
+            "idMal": 63061,
+            "title": {
+              "romaji": "Uchi no Otouto-domo ga Sumimasen",
+              "english": "Please Excuse My Younger Brothers"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 24,
+            "season": "SUMMER",
+            "seasonYear": 2026,
+            "averageScore": 69,
+            "popularity": 14329,
+            "duration": 24,
+            "genres": [
+              "Comedy",
+              "Romance",
+              "Slice of Life"
+            ],
+            "siteUrl": "https://anilist.co/anime/203490",
+            "nextAiringEpisode": {
+              "airingAt": 1796396400,
+              "episode": 22
+            },
+            "airing": {
+              "airingAt": 1796396400,
+              "episode": 22
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203490-YQXiymUiDQNA.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203490-YQXiymUiDQNA.jpg",
+              "color": "#fef150"
+            },
+            "studio": "Lay-duce",
+            "airing_day": "Fri"
+          }
+        ],
+        "date_range": "Dec 4 – 6",
+        "seed": 49
+      },
+      "anime_ids": [
+        204650,
+        187402,
+        200455,
+        118123,
+        203490
+      ],
+      "caption": "What to watch this weekend: new Fall 2026 episodes 🍿\n\n1. TOUGEN ANKI: Nikko Kegon Falls Arc — Ep 10 (Fri)\n2. A Tale of the Secret Saint — Ep 11 (Sat)\n3. Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé — Ep 10 (Sun)\n4. Holo no Graffiti — Ep 395 (Sun)\n5. Please Excuse My Younger Brothers — Ep 22 (Fri)\n\nTag the friend you're watching TOUGEN ANKI: Nikko Kegon Falls Arc with.\nNever miss an episode with MyAnimeDex (link in bio).\n\n#anime #newanime #fall2026anime #tougenanki #myanimedex"
+    },
+    "2026-12-03:story": {
+      "kind": "story_download",
+      "slot": "story",
+      "date": "2026-12-03",
+      "data": {
+        "variant": 1
+      },
+      "anime_ids": []
+    },
+    "2026-12-04:reel": {
+      "kind": "reel_quick_quiz",
+      "slot": "reel",
+      "date": "2026-12-04",
+      "data": {
+        "rounds": [
+          {
+            "id": 20665,
+            "idMal": 23273,
+            "title": {
+              "romaji": "Shigatsu wa Kimi no Uso",
+              "english": "Your lie in April"
+            },
+            "format": "TV",
+            "status": "FINISHED",
+            "episodes": 22,
+            "season": "FALL",
+            "seasonYear": 2014,
+            "averageScore": 84,
+            "popularity": 627983,
+            "duration": 23,
+            "genres": [
+              "Drama",
+              "Music",
+              "Romance",
+              "Slice of Life"
+            ],
+            "siteUrl": "https://anilist.co/anime/20665",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20665-TLgkL8T8IRFd.png",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20665-TLgkL8T8IRFd.png",
+              "color": "#e4bb50"
+            },
+            "studio": "A-1 Pictures",
+            "focus": [
+              0.59,
+              0.38
+            ]
+          }
+        ],
+        "seed": 49
+      },
+      "anime_ids": [
+        20665
+      ],
+      "caption": "Only real anime fans get this in 3 seconds 👀 Comment your guess!\n\n🔔 Follow for a new \"guess the anime\" every day.\n\n#anime #guesstheanime #animequiz #myanimedex"
+    },
+    "2026-12-04:story": {
+      "kind": "story_weekend",
+      "slot": "story",
+      "date": "2026-12-04",
+      "data": {
+        "anime": {
+          "id": 202269,
+          "idMal": 62936,
+          "title": {
+            "romaji": "Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",
+            "english": "Love Unseen Beneath the Clear Night Sky"
+          },
+          "format": "TV",
+          "status": "FINISHED",
+          "episodes": 12,
+          "season": "SUMMER",
+          "seasonYear": 2026,
+          "averageScore": 84,
+          "popularity": 58972,
+          "duration": 24,
+          "genres": [
+            "Drama",
+            "Romance"
+          ],
+          "siteUrl": "https://anilist.co/anime/202269",
+          "nextAiringEpisode": null,
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202269-7KNj8s2fSsJJ.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202269-7KNj8s2fSsJJ.jpg",
+            "color": "#5da1e4"
+          },
+          "studio": "Makaria"
+        }
+      },
+      "anime_ids": [
+        202269
+      ]
+    },
+    "2026-12-05:post": {
+      "kind": "top5",
+      "slot": "post",
+      "date": "2026-12-05",
+      "data": {
+        "items": [
+          {
+            "id": 195604,
+            "idMal": 61967,
+            "title": {
+              "romaji": "Black Clover 2nd Season",
+              "english": "Black Clover Season 2"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": null,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 88,
+            "popularity": 115451,
+            "duration": 24,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Comedy",
+              "Fantasy"
+            ],
+            "siteUrl": "https://anilist.co/anime/195604",
+            "nextAiringEpisode": {
+              "airingAt": 1796479200,
+              "episode": 10
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
+              "color": "#f1a143"
+            },
+            "studio": "Studio Pierrot",
+            "rank": 1,
+            "movement": 0
+          },
+          {
+            "id": 210482,
+            "idMal": 61469,
+            "title": {
+              "romaji": "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE",
+              "english": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE"
+            },
+            "format": "ONA",
+            "status": "RELEASING",
+            "episodes": 11,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 86,
+            "popularity": 54801,
+            "duration": 23,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Drama",
+              "Mystery",
+              "Supernatural"
+            ],
+            "siteUrl": "https://anilist.co/anime/210482",
+            "nextAiringEpisode": {
+              "airingAt": 1796371200,
+              "episode": 11
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210482-P1VNKbqdJ6Zj.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx210482-P1VNKbqdJ6Zj.jpg",
+              "color": "#f1ae50"
+            },
+            "studio": "david production",
+            "rank": 2,
+            "movement": 0
+          },
+          {
+            "id": 195516,
+            "idMal": 61987,
+            "title": {
+              "romaji": "Kusuriya no Hitorigoto 3rd Season",
+              "english": "The Apothecary Diaries Season 3"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 12,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 85,
+            "popularity": 118594,
+            "duration": 24,
+            "genres": [
+              "Drama",
+              "Mystery"
+            ],
+            "siteUrl": "https://anilist.co/anime/195516",
+            "nextAiringEpisode": {
+              "airingAt": 1796392800,
+              "episode": 10
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195516-MJpUZlOberqH.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
+              "color": "#e4a128"
+            },
+            "studio": "OLM",
+            "rank": 3,
+            "movement": 0
+          },
+          {
+            "id": 195539,
+            "idMal": 61990,
+            "title": {
+              "romaji": "Cyberpunk: Edgerunners 2",
+              "english": "Cyberpunk: Edgerunners 2"
+            },
+            "format": "ONA",
+            "status": "FINISHED",
+            "episodes": 10,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 83,
+            "popularity": 130447,
+            "duration": 28,
+            "genres": [
+              "Action",
+              "Drama",
+              "Sci-Fi"
+            ],
+            "siteUrl": "https://anilist.co/anime/195539",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195539-4LdfmKIHzuxr.png",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195539-4LdfmKIHzuxr.png",
+              "color": "#fe286b"
+            },
+            "studio": "TRIGGER",
+            "rank": 4,
+            "movement": 0
+          },
+          {
+            "id": 213805,
+            "idMal": 64534,
+            "title": {
+              "romaji": "Koori no Jouheki 2nd Season",
+              "english": "The Ramparts of Ice Season 2"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 13,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 82,
+            "popularity": 43401,
+            "duration": 25,
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance",
+              "Slice of Life"
+            ],
+            "siteUrl": "https://anilist.co/anime/213805",
+            "nextAiringEpisode": {
+              "airingAt": 1796309760,
+              "episode": 10
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213805-Nokui3uWlIlw.png",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
+              "color": "#e4a143"
+            },
+            "studio": "Studio KAI",
+            "rank": 5,
+            "movement": "new"
+          }
+        ],
+        "season": "FALL",
+        "year": 2026,
+        "lens": {
+          "id": "season_score",
+          "hook": [
+            "TOP 5",
+            "ANIME THIS",
+            "SEASON"
+          ],
+          "cover_title": "THIS SEASON",
+          "banner": "RANKED BY FAN SCORE",
+          "header": "TOP 5 THIS SEASON",
+          "chip": "FALL 2026",
+          "footnote": "Popular titles only (20K+ on lists)"
+        },
+        "min_popularity_label": "20K",
+        "seed": 49
+      },
+      "anime_ids": [
+        195604,
+        210482,
+        195516,
+        195539,
+        213805
+      ],
+      "caption": "Top 5 Fall 2026 anime right now, ranked by fans ⭐\n\n#1 Black Clover Season 2 — 8.8/10\n#2 STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE — 8.6/10\n#3 The Apothecary Diaries Season 3 — 8.5/10\n#4 Cyberpunk: Edgerunners 2 — 8.3/10\n#5 The Ramparts of Ice Season 2 — 8.2/10\n\nSwipe to the end and tell us what's missing from this list.\nBuild your own ranking in MyAnimeDex — free on iOS & Android, link in bio.\n\n#anime #animeranking #fall2026anime #blackclover #myanimedex"
+    },
+    "2026-12-05:reel": {
+      "kind": "reel_quick_quiz",
+      "slot": "reel",
+      "date": "2026-12-05",
+      "data": {
+        "rounds": [
+          {
+            "id": 101291,
+            "idMal": 37450,
+            "title": {
+              "romaji": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
+              "english": "Rascal Does Not Dream of Bunny Girl Senpai"
+            },
+            "format": "TV",
+            "status": "FINISHED",
+            "episodes": 13,
+            "season": "FALL",
+            "seasonYear": 2018,
+            "averageScore": 81,
+            "popularity": 595205,
+            "duration": 25,
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Mystery",
+              "Psychological",
+              "Romance",
+              "Supernatural"
+            ],
+            "siteUrl": "https://anilist.co/anime/101291",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx101291-wfEdgPqtfU0l.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101291-wfEdgPqtfU0l.jpg",
+              "color": "#0d43f1"
+            },
+            "studio": "CloverWorks",
+            "focus": [
+              0.52,
+              0.35
+            ]
+          }
+        ],
+        "seed": 49
+      },
+      "anime_ids": [
+        101291
+      ],
+      "caption": "Only real anime fans get this in 3 seconds 👀 Comment your guess!\n\n🔔 Follow for a new \"guess the anime\" every day.\n\n#anime #guesstheanime #animequiz #myanimedex"
+    },
+    "2026-12-06:reel": {
+      "kind": "reel_top5",
+      "slot": "reel",
+      "date": "2026-12-06",
+      "data": {
+        "items": [
+          {
+            "id": 213658,
+            "idMal": 64505,
+            "title": {
+              "romaji": "Diamond no Ace act II: Second Season Part 2",
+              "english": "Ace of the Diamond act II -Second Season-"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": null,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 82,
+            "popularity": 5074,
+            "duration": 23,
+            "genres": [
+              "Sports"
+            ],
+            "siteUrl": "https://anilist.co/anime/213658",
+            "nextAiringEpisode": {
+              "airingAt": 1796545800,
+              "episode": 9
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213658-D3BPJaqawLxS.png",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213658-D3BPJaqawLxS.png",
+              "color": "#1a93d6"
+            },
+            "studio": "OLM",
+            "rank": 1,
+            "badge": "UNDERRATED"
+          },
+          {
+            "id": 198727,
+            "idMal": 62484,
+            "title": {
+              "romaji": "Chitose-kun wa Ramune Bin no Naka Part 2",
+              "english": "Chitose Is in the Ramune Bottle 2nd Cour"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 11,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 78,
+            "popularity": 18016,
+            "duration": 24,
+            "genres": [
+              "Comedy",
+              "Romance"
+            ],
+            "siteUrl": "https://anilist.co/anime/198727",
+            "nextAiringEpisode": {
+              "airingAt": 1796133600,
+              "episode": 8
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198727-BL0JTpg0G8tq.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198727-BL0JTpg0G8tq.jpg",
+              "color": "#bbe4f1"
+            },
+            "studio": "feel.",
+            "rank": 2,
+            "badge": "UNDERRATED"
+          },
+          {
+            "id": 188034,
+            "idMal": 61227,
+            "title": {
+              "romaji": "Girls und Panzer: Motto Love Love Sakusen desu!",
+              "english": null
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 12,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 75,
+            "popularity": 4285,
+            "duration": 24,
+            "genres": [
+              "Comedy"
+            ],
+            "siteUrl": "https://anilist.co/anime/188034",
+            "nextAiringEpisode": {
+              "airingAt": 1796308200,
+              "episode": 9
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188034-oRwVKBMezOOk.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188034-oRwVKBMezOOk.jpg",
+              "color": "#5086e4"
+            },
+            "studio": "P.A.WORKS",
+            "rank": 3,
+            "badge": "UNDERRATED"
+          },
+          {
+            "id": 213657,
+            "idMal": 64503,
+            "title": {
+              "romaji": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+              "english": "Mission: Yozakura Family Season 2 Part 2"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": null,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 73,
+            "popularity": 11468,
+            "duration": null,
+            "genres": [
+              "Action",
+              "Comedy",
+              "Romance"
+            ],
+            "siteUrl": "https://anilist.co/anime/213657",
+            "nextAiringEpisode": {
+              "airingAt": 1796544000,
+              "episode": 9
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213657-ORNXVEBCjXaz.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213657-ORNXVEBCjXaz.jpg",
+              "color": "#5dbbe4"
+            },
+            "studio": "SILVER LINK.",
+            "rank": 4,
+            "badge": "UNDERRATED"
+          },
+          {
+            "id": 215835,
+            "idMal": 64867,
+            "title": {
+              "romaji": "Umayuru: Full Gate!",
+              "english": null
+            },
+            "format": "ONA",
+            "status": "RELEASING",
+            "episodes": 26,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 70,
+            "popularity": 3245,
+            "duration": 3,
+            "genres": [
+              "Comedy",
+              "Slice of Life"
+            ],
+            "siteUrl": "https://anilist.co/anime/215835",
+            "nextAiringEpisode": {
+              "airingAt": 1796558400,
+              "episode": 11
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215835-B0seSw93V5qM.png",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215835-B0seSw93V5qM.png",
+              "color": "#43aef1"
+            },
+            "studio": "AtoriE",
+            "rank": 5,
+            "badge": "UNDERRATED"
+          }
+        ],
+        "season": "FALL",
+        "year": 2026,
+        "lens": {
+          "id": "hidden_gems",
+          "hook": [
+            "TOP 5",
+            "HIDDEN",
+            "GEMS"
+          ],
+          "cover_title": "HIDDEN GEMS",
+          "banner": "HIGH SCORES, LOW HYPE",
+          "header": "HIDDEN GEMS · FALL 2026",
+          "chip": "FALL 2026",
+          "footnote": "7.0+ fan score, under 25K on lists"
+        },
+        "min_popularity_label": "20K",
+        "seed": 49
+      },
+      "anime_ids": [
+        213658,
+        198727,
+        188034,
+        213657,
+        215835
+      ],
+      "caption": "Top 5 hidden gem anime of Fall 2026. Watch till #1 👀\n\n#1 Ace of the Diamond act II -Second Season- — 8.2/10\n#2 Chitose Is in the Ramune Bottle 2nd Cour — 7.8/10\n#3 Girls und Panzer: Motto Love Love Sakusen desu! — 7.5/10\n#4 Mission: Yozakura Family Season 2 Part 2 — 7.3/10\n#5 Umayuru: Full Gate! — 7.0/10\n\nDid you know them? Save this for your next binge 👀\nMyAnimeDex · free on iOS & Android · link in bio.\n\n#anime #animeranking #fall2026anime #aceofthediamondact #myanimedex"
+    }
+  }
+}
