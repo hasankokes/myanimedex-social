@@ -817,6 +817,12 @@
       "kind": "story_your_pick",
       "media_id": "18087650165757425",
       "published_at": "2026-12-02T14:02:42+00:00"
+    },
+    "2026-12-03:story": {
+      "anime_ids": [],
+      "kind": "story_download",
+      "media_id": "18188381857423235",
+      "published_at": "2026-12-03T14:02:10+00:00"
     }
   },
   "tips": {
