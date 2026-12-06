@@ -1,0 +1,1500 @@
+{
+  "week": "2026-W50",
+  "generated_at": "2026-12-06T12:01:08+00:00",
+  "slots": {
+    "2026-12-07:post": {
+      "kind": "airing_week",
+      "slot": "post",
+      "date": "2026-12-07",
+      "data": {
+        "items": [
+          {
+            "id": 152677,
+            "idMal": 52480,
+            "title": {
+              "romaji": "Tantei wa Mou, Shindeiru. Season 2",
+              "english": "The Detective Is Already Dead Season 2"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 13,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 70,
+            "popularity": 28287,
+            "duration": 24,
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Mystery",
+              "Romance",
+              "Supernatural"
+            ],
+            "siteUrl": "https://anilist.co/anime/152677",
+            "nextAiringEpisode": {
+              "airingAt": 1796819400,
+              "episode": 10
+            },
+            "airing": {
+              "airingAt": 1796819400,
+              "episode": 10
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png",
+              "color": null
+            },
+            "studio": "ENGI",
+            "airing_day": "Wed"
+          },
+          {
+            "id": 209502,
+            "idMal": 63754,
+            "title": {
+              "romaji": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+              "english": "The Cold Sato-san is Only Sweet to Me"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 12,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 66,
+            "popularity": 26422,
+            "duration": 24,
+            "genres": [
+              "Comedy",
+              "Romance"
+            ],
+            "siteUrl": "https://anilist.co/anime/209502",
+            "nextAiringEpisode": {
+              "airingAt": 1796734800,
+              "episode": 10
+            },
+            "airing": {
+              "airingAt": 1796734800,
+              "episode": 10
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209502-C81oN8M4Smlo.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209502-C81oN8M4Smlo.jpg",
+              "color": "#f1bb50"
+            },
+            "studio": "Tezuka Productions",
+            "airing_day": "Tue"
+          },
+          {
+            "id": 211778,
+            "idMal": 64084,
+            "title": {
+              "romaji": "Sekai Saikyou no Majo, Hajimemashita",
+              "english": "The World's Strongest Witch"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": null,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 70,
+            "popularity": 26091,
+            "duration": 24,
+            "genres": [
+              "Action",
+              "Comedy",
+              "Fantasy"
+            ],
+            "siteUrl": "https://anilist.co/anime/211778",
+            "nextAiringEpisode": {
+              "airingAt": 1796821200,
+              "episode": 10
+            },
+            "airing": {
+              "airingAt": 1796821200,
+              "episode": 10
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg",
+              "color": "#5dbbf1"
+            },
+            "studio": "Bridge",
+            "airing_day": "Wed"
+          },
+          {
+            "id": 204011,
+            "idMal": 63098,
+            "title": {
+              "romaji": "PSYЯEN",
+              "english": "PSYREN"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": null,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 69,
+            "popularity": 26052,
+            "duration": 24,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Sci-Fi"
+            ],
+            "siteUrl": "https://anilist.co/anime/204011",
+            "nextAiringEpisode": {
+              "airingAt": 1796652000,
+              "episode": 7
+            },
+            "airing": {
+              "airingAt": 1796652000,
+              "episode": 7
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204011-j45RZoqYbdZK.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg",
+              "color": "#0dd6e4"
+            },
+            "studio": "Satelight",
+            "airing_day": "Mon"
+          },
+          {
+            "id": 212503,
+            "idMal": 64254,
+            "title": {
+              "romaji": "Hyouken no Majutsushi ga Sekai wo Suberu II",
+              "english": "The Iceblade Sorcerer Shall Rule the World II"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": null,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 65,
+            "popularity": 25946,
+            "duration": 24,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Fantasy"
+            ],
+            "siteUrl": "https://anilist.co/anime/212503",
+            "nextAiringEpisode": {
+              "airingAt": 1796920080,
+              "episode": 10
+            },
+            "airing": {
+              "airingAt": 1796920080,
+              "episode": 10
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212503-sXBpRZr96c4e.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212503-sXBpRZr96c4e.jpg",
+              "color": "#4378e4"
+            },
+            "studio": "Zero-G",
+            "airing_day": "Thu"
+          }
+        ],
+        "date_range": "Dec 7 – 13",
+        "season": "FALL",
+        "year": 2026
+      },
+      "anime_ids": [
+        152677,
+        209502,
+        211778,
+        204011,
+        212503
+      ],
+      "caption": "This week's anime episodes you shouldn't miss — Fall 2026 edition ⚡\n\n1. The Detective Is Already Dead Season 2 — Ep 10 (Wed)\n2. The Cold Sato-san is Only Sweet to Me — Ep 10 (Tue)\n3. The World's Strongest Witch — Ep 10 (Wed)\n4. PSYREN — Ep 7 (Mon)\n5. The Iceblade Sorcerer Shall Rule the World II — Ep 10 (Thu)\n\nDrop a 🔥 for your favorite of the week.\nNever miss a drop: MyAnimeDex tracks your watchlist and airing calendar. Link in bio.\n\n#anime #newanime #fall2026anime #tanteiwamoushindeiru #myanimedex"
+    },
+    "2026-12-07:reel": {
+      "kind": "reel_quick_quiz",
+      "slot": "reel",
+      "date": "2026-12-07",
+      "data": {
+        "rounds": [
+          {
+            "id": 20850,
+            "idMal": 27899,
+            "title": {
+              "romaji": "Tokyo Ghoul √A",
+              "english": "Tokyo Ghoul √A"
+            },
+            "format": "TV",
+            "status": "FINISHED",
+            "episodes": 12,
+            "season": "WINTER",
+            "seasonYear": 2015,
+            "averageScore": 67,
+            "popularity": 416373,
+            "duration": 24,
+            "genres": [
+              "Action",
+              "Drama",
+              "Horror",
+              "Mystery",
+              "Psychological",
+              "Supernatural"
+            ],
+            "siteUrl": "https://anilist.co/anime/20850",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20850-glDf9EMKeCwe.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20850-glDf9EMKeCwe.jpg",
+              "color": "#e47828"
+            },
+            "studio": "Studio Pierrot",
+            "focus": [
+              0.4,
+              0.35
+            ]
+          }
+        ],
+        "seed": 50
+      },
+      "anime_ids": [
+        20850
+      ],
+      "caption": "Zoomed in, pixelated, 3 seconds. Did you get it? 🔍\n\nComment ✅ or ❌ and follow @myanimedex for tomorrow's.\n\n#anime #guesstheanime #animequiz #myanimedex"
+    },
+    "2026-12-07:story": {
+      "kind": "story_anime_of_day",
+      "slot": "story",
+      "date": "2026-12-07",
+      "data": {
+        "anime": {
+          "id": 180894,
+          "idMal": 59787,
+          "title": {
+            "romaji": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
+            "english": "Romelia War Chronicle"
+          },
+          "format": "ONA",
+          "status": "RELEASING",
+          "episodes": 12,
+          "season": "FALL",
+          "seasonYear": 2026,
+          "averageScore": 74,
+          "popularity": 23058,
+          "duration": 24,
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Fantasy"
+          ],
+          "siteUrl": "https://anilist.co/anime/180894",
+          "nextAiringEpisode": {
+            "airingAt": 1797076800,
+            "episode": 11
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180894-o3pz4DWFm3je.png",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180894-o3pz4DWFm3je.png",
+            "color": "#4393e4"
+          },
+          "studio": "Atra"
+        },
+        "season": "FALL",
+        "year": 2026
+      },
+      "anime_ids": [
+        180894
+      ]
+    },
+    "2026-12-08:reel": {
+      "kind": "reel_quiz",
+      "slot": "reel",
+      "date": "2026-12-08",
+      "data": {
+        "rounds": [
+          {
+            "id": 21507,
+            "idMal": 32182,
+            "title": {
+              "romaji": "Mob Psycho 100",
+              "english": "Mob Psycho 100"
+            },
+            "format": "TV",
+            "status": "FINISHED",
+            "episodes": 12,
+            "season": "SUMMER",
+            "seasonYear": 2016,
+            "averageScore": 84,
+            "popularity": 643592,
+            "duration": 24,
+            "genres": [
+              "Action",
+              "Comedy",
+              "Drama",
+              "Psychological",
+              "Slice of Life",
+              "Supernatural"
+            ],
+            "siteUrl": "https://anilist.co/anime/21507",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21507-6YUSbh2m0N1p.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21507-6YUSbh2m0N1p.jpg",
+              "color": "#d65d1a"
+            },
+            "studio": "bones",
+            "level": "EASY",
+            "focus": [
+              0.69,
+              0.34
+            ]
+          },
+          {
+            "id": 6547,
+            "idMal": 6547,
+            "title": {
+              "romaji": "Angel Beats!",
+              "english": "Angel Beats!"
+            },
+            "format": "TV",
+            "status": "FINISHED",
+            "episodes": 13,
+            "season": "SPRING",
+            "seasonYear": 2010,
+            "averageScore": 77,
+            "popularity": 452447,
+            "duration": 24,
+            "genres": [
+              "Action",
+              "Comedy",
+              "Drama",
+              "Supernatural"
+            ],
+            "siteUrl": "https://anilist.co/anime/6547",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx6547-SYexAn5aFyss.png",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx6547-SYexAn5aFyss.png",
+              "color": "#5d78f1"
+            },
+            "studio": "P.A.WORKS",
+            "level": "MEDIUM",
+            "focus": [
+              0.47,
+              0.33
+            ]
+          },
+          {
+            "id": 21804,
+            "idMal": 33255,
+            "title": {
+              "romaji": "Saiki Kusuo no Ψ-nan",
+              "english": "The Disastrous Life of Saiki K."
+            },
+            "format": "TV_SHORT",
+            "status": "FINISHED",
+            "episodes": 120,
+            "season": "SUMMER",
+            "seasonYear": 2016,
+            "averageScore": 83,
+            "popularity": 369802,
+            "duration": 5,
+            "genres": [
+              "Comedy",
+              "Slice of Life",
+              "Supernatural"
+            ],
+            "siteUrl": "https://anilist.co/anime/21804",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21804-As6tDLAvEvNY.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21804-As6tDLAvEvNY.jpg",
+              "color": "#f1bb1a"
+            },
+            "studio": "J.C.STAFF",
+            "level": "HARD",
+            "focus": [
+              0.32,
+              0.34
+            ]
+          }
+        ],
+        "seed": 50
+      },
+      "anime_ids": [
+        21507,
+        6547,
+        21804
+      ],
+      "caption": "Guess the anime from the zoomed-in poster 🔍 3 rounds: easy, medium, HARD.\n\nHow many did you get? Comment your score /3 👇\nTag the friend who thinks they know every anime.\n\n#anime #animequiz #guesstheanime #myanimedex"
+    },
+    "2026-12-08:story": {
+      "kind": "story_tip",
+      "slot": "story",
+      "date": "2026-12-08",
+      "data": {
+        "tip": {
+          "id": "top10-pin",
+          "title": "Pin your Top 10",
+          "text": "Go to Profile > My Top 10 > Edit, pick from your list and reorder.",
+          "screenshot": "assets/screenshots/app/light/top10.jpg"
+        }
+      },
+      "anime_ids": []
+    },
+    "2026-12-09:post": {
+      "kind": "feature",
+      "slot": "post",
+      "date": "2026-12-09",
+      "data": {
+        "feature": {
+          "id": "for-you",
+          "title": "Picks made for you",
+          "description": "For You learns from your whole list. Shows you rate higher weigh more, dropped ones count against, and every pick tells you why.",
+          "kicker": "PRO FEATURE",
+          "screenshot": "assets/screenshots/app/dark/for_you.jpg"
+        }
+      },
+      "anime_ids": [],
+      "caption": "Built for anime fans: Picks made for you 💛\n\nFor You learns from your whole list. Shows you rate higher weigh more, dropped ones count against, and every pick tells you why.\n\nTrack what you watch, what's next and what's airing this season with MyAnimeDex. Link in bio.\n\n👉 Swipe to see it in the app.\n\n#anime #animeapp #animetracker #myanimedex"
+    },
+    "2026-12-09:reel": {
+      "kind": "reel_quick_quiz",
+      "slot": "reel",
+      "date": "2026-12-09",
+      "data": {
+        "rounds": [
+          {
+            "id": 2001,
+            "idMal": 2001,
+            "title": {
+              "romaji": "Tengen Toppa Gurren Lagann",
+              "english": "Gurren Lagann"
+            },
+            "format": "TV",
+            "status": "FINISHED",
+            "episodes": 27,
+            "season": "SPRING",
+            "seasonYear": 2007,
+            "averageScore": 85,
+            "popularity": 392470,
+            "duration": 24,
+            "genres": [
+              "Action",
+              "Comedy",
+              "Drama",
+              "Mecha",
+              "Romance",
+              "Sci-Fi"
+            ],
+            "siteUrl": "https://anilist.co/anime/2001",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx2001-XwRnjzGeFWRQ.png",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx2001-XwRnjzGeFWRQ.png",
+              "color": "#f15d35"
+            },
+            "studio": "GAINAX",
+            "focus": [
+              0.33,
+              0.43
+            ]
+          }
+        ],
+        "seed": 50
+      },
+      "anime_ids": [
+        2001
+      ],
+      "caption": "Zoomed in, pixelated, 3 seconds. Did you get it? 🔍\n\nComment ✅ or ❌ and follow @myanimedex for tomorrow's.\n\n#anime #guesstheanime #animequiz #myanimedex"
+    },
+    "2026-12-09:story": {
+      "kind": "story_your_pick",
+      "slot": "story",
+      "date": "2026-12-09",
+      "data": {
+        "a": {
+          "id": 195571,
+          "idMal": 61999,
+          "title": {
+            "romaji": "Shuiro no Kamen",
+            "english": "The Vermilion Mask"
+          },
+          "format": "TV",
+          "status": "RELEASING",
+          "episodes": null,
+          "season": "FALL",
+          "seasonYear": 2026,
+          "averageScore": 67,
+          "popularity": 20250,
+          "duration": 24,
+          "genres": [
+            "Action",
+            "Drama",
+            "Supernatural"
+          ],
+          "siteUrl": "https://anilist.co/anime/195571",
+          "nextAiringEpisode": {
+            "airingAt": 1797064200,
+            "episode": 10
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195571-fvj7u5GI7BRT.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195571-fvj7u5GI7BRT.jpg",
+            "color": "#e4bb5d"
+          },
+          "studio": "100studio"
+        },
+        "b": {
+          "id": 186742,
+          "idMal": 61014,
+          "title": {
+            "romaji": "Toaru Anbu no ITEM",
+            "english": "A Certain Dark Item"
+          },
+          "format": "TV",
+          "status": "RELEASING",
+          "episodes": 11,
+          "season": "FALL",
+          "seasonYear": 2026,
+          "averageScore": 66,
+          "popularity": 19396,
+          "duration": 23,
+          "genres": [
+            "Action",
+            "Sci-Fi"
+          ],
+          "siteUrl": "https://anilist.co/anime/186742",
+          "nextAiringEpisode": {
+            "airingAt": 1797600600,
+            "episode": 10
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186742-v7yfbefc8fuO.png",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186742-v7yfbefc8fuO.png",
+            "color": "#35f1a1"
+          },
+          "studio": "J.C.STAFF"
+        },
+        "season": "FALL",
+        "year": 2026
+      },
+      "anime_ids": [
+        195571,
+        186742
+      ]
+    },
+    "2026-12-10:reel": {
+      "kind": "reel_recs",
+      "slot": "reel",
+      "date": "2026-12-10",
+      "data": {
+        "anchor": {
+          "id": 127230,
+          "idMal": 44511,
+          "title": {
+            "romaji": "Chainsaw Man",
+            "english": "Chainsaw Man"
+          },
+          "format": "TV",
+          "status": "FINISHED",
+          "episodes": 12,
+          "season": "FALL",
+          "seasonYear": 2022,
+          "averageScore": 83,
+          "popularity": 659680,
+          "duration": 25,
+          "genres": [
+            "Action",
+            "Drama",
+            "Horror",
+            "Supernatural"
+          ],
+          "siteUrl": "https://anilist.co/anime/127230",
+          "nextAiringEpisode": null,
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx127230-DdP4vAdssLoz.png",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx127230-DdP4vAdssLoz.png",
+            "color": "#6b1a1a"
+          },
+          "studio": "MAPPA"
+        },
+        "recs": [
+          {
+            "id": 113415,
+            "idMal": 40748,
+            "title": {
+              "romaji": "Jujutsu Kaisen",
+              "english": "JUJUTSU KAISEN"
+            },
+            "format": "TV",
+            "status": "FINISHED",
+            "episodes": 24,
+            "season": "FALL",
+            "seasonYear": 2020,
+            "averageScore": 84,
+            "popularity": 1004402,
+            "duration": 24,
+            "genres": [
+              "Action",
+              "Drama",
+              "Supernatural"
+            ],
+            "siteUrl": "https://anilist.co/anime/113415",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx113415-LHBAeoZDIsnF.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx113415-LHBAeoZDIsnF.jpg",
+              "color": "#e45d5d"
+            },
+            "studio": "MAPPA",
+            "shared": [
+              "Action",
+              "Drama"
+            ]
+          },
+          {
+            "id": 105228,
+            "idMal": 38668,
+            "title": {
+              "romaji": "Dorohedoro",
+              "english": "Dorohedoro"
+            },
+            "format": "TV",
+            "status": "FINISHED",
+            "episodes": 12,
+            "season": "WINTER",
+            "seasonYear": 2020,
+            "averageScore": 79,
+            "popularity": 196281,
+            "duration": 24,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Comedy",
+              "Fantasy",
+              "Horror",
+              "Mystery"
+            ],
+            "siteUrl": "https://anilist.co/anime/105228",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx105228-I4xr84QS9Pvk.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx105228-I4xr84QS9Pvk.jpg",
+              "color": "#6b431a"
+            },
+            "studio": "MAPPA",
+            "shared": [
+              "Action",
+              "Horror"
+            ]
+          },
+          {
+            "id": 98460,
+            "idMal": 35120,
+            "title": {
+              "romaji": "DEVILMAN crybaby",
+              "english": "Devilman Crybaby"
+            },
+            "format": "ONA",
+            "status": "FINISHED",
+            "episodes": 10,
+            "season": "WINTER",
+            "seasonYear": 2018,
+            "averageScore": 76,
+            "popularity": 361268,
+            "duration": 25,
+            "genres": [
+              "Action",
+              "Drama",
+              "Horror",
+              "Psychological",
+              "Supernatural"
+            ],
+            "siteUrl": "https://anilist.co/anime/98460",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx98460-bLtH2c3jd6sV.png",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx98460-bLtH2c3jd6sV.png",
+              "color": "#f1e4c9"
+            },
+            "studio": "Science SARU",
+            "shared": [
+              "Action",
+              "Drama"
+            ]
+          }
+        ],
+        "seed": 50
+      },
+      "anime_ids": [
+        113415,
+        105228,
+        98460
+      ],
+      "caption": "If you liked Chainsaw Man, watch these next 👇\n\n1. JUJUTSU KAISEN — 8.4/10\n2. Dorohedoro — 7.9/10\n3. Devilman Crybaby — 7.6/10\n\nSave this for your next binge 📌\nPicked from fan recommendations. Track them all in MyAnimeDex — link in bio.\n\n#anime #animerecommendations #chainsawman #animetowatch #myanimedex"
+    },
+    "2026-12-10:story": {
+      "kind": "story_download",
+      "slot": "story",
+      "date": "2026-12-10",
+      "data": {
+        "variant": 0
+      },
+      "anime_ids": []
+    },
+    "2026-12-11:reel": {
+      "kind": "reel_quick_quiz",
+      "slot": "reel",
+      "date": "2026-12-11",
+      "data": {
+        "rounds": [
+          {
+            "id": 3588,
+            "idMal": 3588,
+            "title": {
+              "romaji": "Soul Eater",
+              "english": "Soul Eater"
+            },
+            "format": "TV",
+            "status": "FINISHED",
+            "episodes": 51,
+            "season": "SPRING",
+            "seasonYear": 2008,
+            "averageScore": 77,
+            "popularity": 404926,
+            "duration": 24,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Comedy",
+              "Fantasy",
+              "Supernatural"
+            ],
+            "siteUrl": "https://anilist.co/anime/3588",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx3588-fSMggQoFSbUI.png",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx3588-fSMggQoFSbUI.png",
+              "color": "#e4bb5d"
+            },
+            "studio": "bones",
+            "focus": [
+              0.47,
+              0.53
+            ]
+          }
+        ],
+        "seed": 50
+      },
+      "anime_ids": [
+        3588
+      ],
+      "caption": "Zoomed in, pixelated, 3 seconds. Did you get it? 🔍\n\nComment ✅ or ❌ and follow @myanimedex for tomorrow's.\n\n#anime #guesstheanime #animequiz #myanimedex"
+    },
+    "2026-12-11:story": {
+      "kind": "story_weekend",
+      "slot": "story",
+      "date": "2026-12-11",
+      "data": {
+        "anime": {
+          "id": 210031,
+          "idMal": 63832,
+          "title": {
+            "romaji": "Seihantai na Kimi to Boku 2nd Season",
+            "english": "You and I Are Polar Opposites Season 2"
+          },
+          "format": "TV",
+          "status": "FINISHED",
+          "episodes": 13,
+          "season": "SUMMER",
+          "seasonYear": 2026,
+          "averageScore": 84,
+          "popularity": 74344,
+          "duration": 24,
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Romance",
+            "Slice of Life"
+          ],
+          "siteUrl": "https://anilist.co/anime/210031",
+          "nextAiringEpisode": null,
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210031-TppgcHZh46LY.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx210031-TppgcHZh46LY.jpg",
+            "color": "#fe5093"
+          },
+          "studio": "Lapin Track"
+        }
+      },
+      "anime_ids": [
+        210031
+      ]
+    },
+    "2026-12-12:post": {
+      "kind": "top5",
+      "slot": "post",
+      "date": "2026-12-12",
+      "data": {
+        "items": [
+          {
+            "id": 195604,
+            "idMal": 61967,
+            "title": {
+              "romaji": "Black Clover 2nd Season",
+              "english": "Black Clover Season 2"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": null,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 88,
+            "popularity": 117604,
+            "duration": 24,
+            "genres": [
+              "Action",
+              "Fantasy"
+            ],
+            "siteUrl": "https://anilist.co/anime/195604",
+            "nextAiringEpisode": {
+              "airingAt": 1797084000,
+              "episode": 11
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
+              "color": "#f1a143"
+            },
+            "studio": "Studio Pierrot",
+            "rank": 1,
+            "badge": "TRENDING"
+          },
+          {
+            "id": 189123,
+            "idMal": 61323,
+            "title": {
+              "romaji": "Ao no Hako Season 2",
+              "english": "Blue Box Season 2"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 12,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 82,
+            "popularity": 56622,
+            "duration": 24,
+            "genres": [
+              "Romance",
+              "Slice of Life",
+              "Sports"
+            ],
+            "siteUrl": "https://anilist.co/anime/189123",
+            "nextAiringEpisode": {
+              "airingAt": 1797147000,
+              "episode": 10
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
+              "color": "#e4ae50"
+            },
+            "studio": "Electric Circus",
+            "rank": 2,
+            "badge": "TRENDING"
+          },
+          {
+            "id": 191788,
+            "idMal": 61603,
+            "title": {
+              "romaji": "Aoashi 2nd Season",
+              "english": "Aoashi Season 2"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 24,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 82,
+            "popularity": 30217,
+            "duration": 24,
+            "genres": [
+              "Sports"
+            ],
+            "siteUrl": "https://anilist.co/anime/191788",
+            "nextAiringEpisode": {
+              "airingAt": 1797148800,
+              "episode": 11
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191788-XC6F24LdX6a4.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg",
+              "color": "#e4ae50"
+            },
+            "studio": "TMS Entertainment",
+            "rank": 3,
+            "badge": "TRENDING"
+          },
+          {
+            "id": 195516,
+            "idMal": 61987,
+            "title": {
+              "romaji": "Kusuriya no Hitorigoto 3rd Season",
+              "english": "The Apothecary Diaries Season 3"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 12,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 85,
+            "popularity": 120851,
+            "duration": 24,
+            "genres": [
+              "Drama",
+              "Mystery"
+            ],
+            "siteUrl": "https://anilist.co/anime/195516",
+            "nextAiringEpisode": {
+              "airingAt": 1796997600,
+              "episode": 11
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195516-MJpUZlOberqH.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
+              "color": "#e4a128"
+            },
+            "studio": "OLM",
+            "rank": 4,
+            "badge": "TRENDING"
+          },
+          {
+            "id": 202250,
+            "idMal": 62922,
+            "title": {
+              "romaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
+              "english": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 12,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 62,
+            "popularity": 30788,
+            "duration": 23,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Fantasy"
+            ],
+            "siteUrl": "https://anilist.co/anime/202250",
+            "nextAiringEpisode": {
+              "airingAt": 1797093000,
+              "episode": 11
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202250-mpm2cvr92Au2.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
+              "color": "#bbe45d"
+            },
+            "studio": "SynergySP",
+            "rank": 5,
+            "badge": "TRENDING"
+          }
+        ],
+        "season": "FALL",
+        "year": 2026,
+        "lens": {
+          "id": "trending",
+          "hook": [
+            "TOP 5",
+            "TRENDING",
+            "THIS WEEK"
+          ],
+          "cover_title": "TRENDING NOW",
+          "banner": "WHAT FANS ARE WATCHING",
+          "header": "TRENDING THIS WEEK",
+          "chip": "THIS WEEK",
+          "footnote": "Ranked by AniList trending activity this week"
+        },
+        "min_popularity_label": "20K",
+        "seed": 50
+      },
+      "anime_ids": [
+        195604,
+        189123,
+        191788,
+        195516,
+        202250
+      ],
+      "caption": "Top 5 trending anime this week 📊\n\n#1 Black Clover Season 2 — 8.8/10\n#2 Blue Box Season 2 — 8.2/10\n#3 Aoashi Season 2 — 8.2/10\n#4 The Apothecary Diaries Season 3 — 8.5/10\n#5 Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest! — 6.2/10\n\nIs Black Clover Season 2 really #1? Which one are you watching right now? 👇\nMyAnimeDex · track what you watch · link in bio.\n\n#anime #animeranking #fall2026anime #blackclover #myanimedex"
+    },
+    "2026-12-12:reel": {
+      "kind": "reel_quick_quiz",
+      "slot": "reel",
+      "date": "2026-12-12",
+      "data": {
+        "rounds": [
+          {
+            "id": 10620,
+            "idMal": 10620,
+            "title": {
+              "romaji": "Mirai Nikki",
+              "english": "The Future Diary"
+            },
+            "format": "TV",
+            "status": "FINISHED",
+            "episodes": 26,
+            "season": "FALL",
+            "seasonYear": 2011,
+            "averageScore": 69,
+            "popularity": 440750,
+            "duration": 23,
+            "genres": [
+              "Action",
+              "Horror",
+              "Mystery",
+              "Psychological",
+              "Supernatural",
+              "Thriller"
+            ],
+            "siteUrl": "https://anilist.co/anime/10620",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx10620-dUZeNej0W4QN.png",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx10620-dUZeNej0W4QN.png",
+              "color": null
+            },
+            "studio": "Asread",
+            "focus": [
+              0.38,
+              0.37
+            ]
+          }
+        ],
+        "seed": 50
+      },
+      "anime_ids": [
+        10620
+      ],
+      "caption": "Zoomed in, pixelated, 3 seconds. Did you get it? 🔍\n\nComment ✅ or ❌ and follow @myanimedex for tomorrow's.\n\n#anime #guesstheanime #animequiz #myanimedex"
+    },
+    "2026-12-13:reel": {
+      "kind": "reel_tierlist",
+      "slot": "reel",
+      "date": "2026-12-13",
+      "data": {
+        "items": [
+          {
+            "id": 195539,
+            "idMal": 61990,
+            "title": {
+              "romaji": "Cyberpunk: Edgerunners 2",
+              "english": "Cyberpunk: Edgerunners 2"
+            },
+            "format": "ONA",
+            "status": "FINISHED",
+            "episodes": 10,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 83,
+            "popularity": 132986,
+            "duration": 28,
+            "genres": [
+              "Action",
+              "Drama",
+              "Sci-Fi"
+            ],
+            "siteUrl": "https://anilist.co/anime/195539",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195539-4LdfmKIHzuxr.png",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195539-4LdfmKIHzuxr.png",
+              "color": "#fe286b"
+            },
+            "studio": "TRIGGER",
+            "tier": "A"
+          },
+          {
+            "id": 195516,
+            "idMal": 61987,
+            "title": {
+              "romaji": "Kusuriya no Hitorigoto 3rd Season",
+              "english": "The Apothecary Diaries Season 3"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 12,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 85,
+            "popularity": 120851,
+            "duration": 24,
+            "genres": [
+              "Drama",
+              "Mystery"
+            ],
+            "siteUrl": "https://anilist.co/anime/195516",
+            "nextAiringEpisode": {
+              "airingAt": 1796997600,
+              "episode": 11
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195516-MJpUZlOberqH.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
+              "color": "#e4a128"
+            },
+            "studio": "OLM",
+            "tier": "S"
+          },
+          {
+            "id": 195604,
+            "idMal": 61967,
+            "title": {
+              "romaji": "Black Clover 2nd Season",
+              "english": "Black Clover Season 2"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": null,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 88,
+            "popularity": 117604,
+            "duration": 24,
+            "genres": [
+              "Action",
+              "Fantasy"
+            ],
+            "siteUrl": "https://anilist.co/anime/195604",
+            "nextAiringEpisode": {
+              "airingAt": 1797084000,
+              "episode": 11
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
+              "color": "#f1a143"
+            },
+            "studio": "Studio Pierrot",
+            "tier": "S"
+          },
+          {
+            "id": 212888,
+            "idMal": 64340,
+            "title": {
+              "romaji": "Tempal: Item no Chikara",
+              "english": "Overgeared"
+            },
+            "format": "ONA",
+            "status": "RELEASING",
+            "episodes": 12,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 78,
+            "popularity": 81612,
+            "duration": 24,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Comedy",
+              "Fantasy"
+            ],
+            "siteUrl": "https://anilist.co/anime/212888",
+            "nextAiringEpisode": {
+              "airingAt": 1796567400,
+              "episode": 11
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212888-NhyvqPt5aIuJ.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
+              "color": "#f19335"
+            },
+            "studio": "J.C.STAFF",
+            "tier": "B"
+          },
+          {
+            "id": 205909,
+            "idMal": 63293,
+            "title": {
+              "romaji": "Hotaru no Yomeiri",
+              "english": "Firefly Wedding"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 12,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 76,
+            "popularity": 64658,
+            "duration": 23,
+            "genres": [
+              "Drama",
+              "Romance"
+            ],
+            "siteUrl": "https://anilist.co/anime/205909",
+            "nextAiringEpisode": {
+              "airingAt": 1796999400,
+              "episode": 10
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
+              "color": "#aebb35"
+            },
+            "studio": "david production",
+            "tier": "B"
+          },
+          {
+            "id": 207329,
+            "idMal": 63431,
+            "title": {
+              "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+              "english": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 12,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 73,
+            "popularity": 59793,
+            "duration": 24,
+            "genres": [
+              "Adventure",
+              "Comedy",
+              "Fantasy",
+              "Slice of Life"
+            ],
+            "siteUrl": "https://anilist.co/anime/207329",
+            "nextAiringEpisode": {
+              "airingAt": 1796742000,
+              "episode": 10
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
+              "color": "#f1e4c9"
+            },
+            "studio": "P.A.WORKS",
+            "tier": "C"
+          },
+          {
+            "id": 159042,
+            "idMal": 53913,
+            "title": {
+              "romaji": "Tensei Shitara Ken Deshita 2nd Season",
+              "english": "Reincarnated as a Sword Season 2"
+            },
+            "format": "ONA",
+            "status": "RELEASING",
+            "episodes": 12,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 75,
+            "popularity": 59345,
+            "duration": 23,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Fantasy"
+            ],
+            "siteUrl": "https://anilist.co/anime/159042",
+            "nextAiringEpisode": {
+              "airingAt": 1796830200,
+              "episode": 11
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx159042-GGFwlDskc5vR.png",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx159042-GGFwlDskc5vR.png",
+              "color": "#f19328"
+            },
+            "studio": "C2C",
+            "tier": "B"
+          },
+          {
+            "id": 189123,
+            "idMal": 61323,
+            "title": {
+              "romaji": "Ao no Hako Season 2",
+              "english": "Blue Box Season 2"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 12,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 82,
+            "popularity": 56622,
+            "duration": 24,
+            "genres": [
+              "Romance",
+              "Slice of Life",
+              "Sports"
+            ],
+            "siteUrl": "https://anilist.co/anime/189123",
+            "nextAiringEpisode": {
+              "airingAt": 1797147000,
+              "episode": 10
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
+              "color": "#e4ae50"
+            },
+            "studio": "Electric Circus",
+            "tier": "A"
+          },
+          {
+            "id": 210482,
+            "idMal": 61469,
+            "title": {
+              "romaji": "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE",
+              "english": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE"
+            },
+            "format": "ONA",
+            "status": "FINISHED",
+            "episodes": 11,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 86,
+            "popularity": 56234,
+            "duration": 23,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Drama",
+              "Mystery",
+              "Supernatural"
+            ],
+            "siteUrl": "https://anilist.co/anime/210482",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210482-P1VNKbqdJ6Zj.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx210482-P1VNKbqdJ6Zj.jpg",
+              "color": "#f1ae50"
+            },
+            "studio": "david production",
+            "tier": "S"
+          },
+          {
+            "id": 213457,
+            "idMal": 64459,
+            "title": {
+              "romaji": "Fool Night",
+              "english": "Fool Night"
+            },
+            "format": "ONA",
+            "status": "FINISHED",
+            "episodes": 12,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 81,
+            "popularity": 50129,
+            "duration": 26,
+            "genres": [
+              "Drama",
+              "Psychological",
+              "Sci-Fi",
+              "Thriller"
+            ],
+            "siteUrl": "https://anilist.co/anime/213457",
+            "nextAiringEpisode": null,
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213457-gN5p1GZjK3zi.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
+              "color": "#93281a"
+            },
+            "studio": "Shaft",
+            "tier": "A"
+          },
+          {
+            "id": 213805,
+            "idMal": 64534,
+            "title": {
+              "romaji": "Koori no Jouheki 2nd Season",
+              "english": "The Ramparts of Ice Season 2"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 13,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 83,
+            "popularity": 44723,
+            "duration": 25,
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance",
+              "Slice of Life"
+            ],
+            "siteUrl": "https://anilist.co/anime/213805",
+            "nextAiringEpisode": {
+              "airingAt": 1796914560,
+              "episode": 11
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213805-Nokui3uWlIlw.png",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
+              "color": "#e4a143"
+            },
+            "studio": "Studio KAI",
+            "tier": "A"
+          },
+          {
+            "id": 178083,
+            "idMal": 59088,
+            "title": {
+              "romaji": "Tokyo Revengers: Santen Sensou-hen",
+              "english": "Tokyo Revengers: War of the Three Titans Arc"
+            },
+            "format": "TV",
+            "status": "RELEASING",
+            "episodes": 13,
+            "season": "FALL",
+            "seasonYear": 2026,
+            "averageScore": 78,
+            "popularity": 42639,
+            "duration": null,
+            "genres": [
+              "Action",
+              "Drama",
+              "Romance",
+              "Supernatural"
+            ],
+            "siteUrl": "https://anilist.co/anime/178083",
+            "nextAiringEpisode": {
+              "airingAt": 1797006180,
+              "episode": 11
+            },
+            "coverImage": {
+              "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178083-bg7pg6TCHwtG.jpg",
+              "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg",
+              "color": "#c99350"
+            },
+            "studio": "LIDENFILMS",
+            "tier": "B"
+          }
+        ],
+        "season": "FALL",
+        "year": 2026,
+        "seed": 50
+      },
+      "anime_ids": [
+        195539,
+        195516,
+        195604,
+        212888,
+        205909,
+        207329,
+        159042,
+        189123,
+        210482,
+        213457,
+        213805,
+        178083
+      ],
+      "caption": "Fall 2026 anime tier list, ranked by fan score 📊\n\nS: The Apothecary Diaries Season 3, Black Clover Season 2, STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE\nA: Cyberpunk: Edgerunners 2, Blue Box Season 2, Fool Night, The Ramparts of Ice Season 2\nB: Overgeared, Firefly Wedding, Reincarnated as a Sword Season 2, Tokyo Revengers: War of the Three Titans Arc\nC: The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life\n\nAgree? Which one is in the wrong tier? 👇\nTrack the whole season in MyAnimeDex — link in bio.\n\n#anime #animetierlist #fall2026anime #animeranking #myanimedex"
+    }
+  }
+}
